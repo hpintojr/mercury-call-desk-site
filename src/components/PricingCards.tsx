@@ -83,7 +83,7 @@ export default function PricingCards({ compact = false }: { compact?: boolean })
               </ul>
 
               <div className="mt-auto pt-6">
-                <Button href={links.demo} full variant={t.popular ? "primary" : "outline"}>{compact && t.ctaShort ? t.ctaShort : t.cta}</Button>
+                <Button href={links.crmCheckout[t.id][annual ? "annual" : "monthly"]} full variant={t.popular ? "primary" : "outline"}>{compact && t.ctaShort ? t.ctaShort : t.cta}</Button>
               </div>
             </article>
           );

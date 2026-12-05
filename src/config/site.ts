@@ -54,6 +54,25 @@ export const links = {
     growth: { monthly: "https://buy.stripe.com/cNifZjggA6SaawC1Tt9R602", annual: "https://buy.stripe.com/7sYfZj6G05O6awC1Tt9R603" },
     pro: { monthly: "https://buy.stripe.com/3cI3cxd4o90i0W20Pp9R604", annual: "https://buy.stripe.com/6oU00laWg0tMfQWapR605" },
   },
+  /**
+   * Mercury CRM native self-serve checkout (Sulus CRM Plans page, login.getmercurycrm.com).
+   * One link per package and billing cycle. Buyer pays, then sets up their own CRM account.
+   * Keys match TierId in src/content/pricing.ts. Enterprise stays quote-only (links.demo).
+   */
+  crmCheckout: {
+    starter: {
+      monthly: "https://login.getmercurycrm.com/checkout/gX7Ulr93ZCpbOJk58tVo?cycle=monthly",
+      annual: "https://login.getmercurycrm.com/checkout/gX7Ulr93ZCpbOJk58tVo?cycle=annual",
+    },
+    professional: {
+      monthly: "https://login.getmercurycrm.com/checkout/bVLPOBEASSkHM8l7DaAJ?cycle=monthly",
+      annual: "https://login.getmercurycrm.com/checkout/bVLPOBEASSkHM8l7DaAJ?cycle=annual",
+    },
+    agencies: {
+      monthly: "https://login.getmercurycrm.com/checkout/mot1UjYyPPxQB42DYnkN?cycle=monthly",
+      annual: "https://login.getmercurycrm.com/checkout/mot1UjYyPPxQB42DYnkN?cycle=annual",
+    },
+  },
   legal: {
     terms: "/terms",
     privacy: "/privacy",
