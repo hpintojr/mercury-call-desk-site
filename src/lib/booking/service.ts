@@ -99,8 +99,7 @@ export async function book(i: BookInput) {
     const appt = await crm.getAppointment(id);
     contactId = appt.contactId;
     const extra: Record<string, unknown> = {};
-    if (i.company) extra.companyName = i.company;
-    if (i.website) extra.website = i.website;
+    if (i.company) extra.company = i.company;
     if (Object.keys(extra).length) await crm.updateContact(contactId, extra).catch((e) => console.warn("[booking] contact update:", String(e)));
     await crm.addContactTags(contactId, i.cal.tags).catch((e) => console.warn("[booking] tags:", String(e)));
   } catch (err) {

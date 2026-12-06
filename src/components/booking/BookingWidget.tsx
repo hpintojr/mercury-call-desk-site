@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import Icon from "@/components/Icon";
 import { links } from "@/config/site";
@@ -42,6 +42,15 @@ export default function BookingWidget({ cal = "demo", placement }: { cal?: "demo
   const questions = cal === "partner" ? PARTNER_QUESTIONS : DEMO_QUESTIONS;
 
   useEffect(() => setTz(detectTz()), []);
+
+  // Keep the widget in view when the step changes (the form is taller than the picker)
+  const boxRef = useRef<HTMLDivElement>(null);
+  const firstRender = useRef(true);
+  useEffect(() => {
+    if (firstRender.current) { firstRender.current = false; return; }
+    const el = boxRef.current;
+    if (el && el.getBoundingClientRect().top < 0) el.scrollIntoView({ behavior: "smooth", block: "start" });
+  }, [step]);
 
   function choose(s: Slot) {
     setSlot(s);
@@ -105,7 +114,7 @@ export default function BookingWidget({ cal = "demo", placement }: { cal?: "demo
   }
 
   return (
-    <div className="overflow-hidden rounded-xl2 border border-mcd-line bg-white shadow-sm">
+    <div ref={boxRef} className="scroll-mt-24 overflow-hidden rounded-xl2 border border-mcd-line bg-white shadow-sm">
       <div className="flex items-center gap-3 border-b border-mcd-line bg-mcd-navy px-5 py-4 text-white sm:px-6">
         <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-white/10">
           <Icon name="calendar" className="h-5 w-5 text-mcd-cyan" />
