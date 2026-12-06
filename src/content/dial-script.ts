@@ -1,5 +1,5 @@
 /**
- * Dial Script — outbound call script for the Mercury Call Desk sales team.
+ * Dial Script — outbound call script for the Mercury CRM sales team.
  * Rendered at /dial-script (password-protected, see src/middleware.ts).
  *
  * Edit the copy here; the page rebuilds itself.
@@ -16,8 +16,8 @@
  */
 
 export const dialScript = {
-  brand: "Mercury Call Desk",
-  shortName: "MCD",
+  brand: "Mercury CRM",
+  shortName: "Mercury",
   version: "v1",
   updated: "8 Sep 2026",
   /** Starter package price — quoted in the script + ROI math. Edit here only. */

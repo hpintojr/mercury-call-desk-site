@@ -10,7 +10,7 @@ import styles from "./cohort.module.css";
 export const metadata: Metadata = {
   title: "MasterClass Executive Cohort | Agency CRM Trial",
   description:
-    "A Mercury Call Desk offer for MasterClass Executive Cohort II: 90 days of Agency access with $10 in usage credit for SMS, email, voice, and AI. Then choose $333/month or $3,333/year.",
+    "A Mercury CRM offer for MasterClass Executive Cohort II: 90 days of Agency access with $10 in usage credit for SMS, email, voice, and AI. Then choose $333/month or $3,333/year.",
 };
 
 const TRIAL_URL = "https://login.mercurycalldesk.com/checkout/2NgSx98BoGVLUVDgjPnh?cycle=monthly";
@@ -48,7 +48,7 @@ export default function CohortPage() {
                 <li className="text-white/90">MasterClass Executive Cohort II</li>
               </ol>
             </nav>
-            <p className="eyebrow text-mcd-cyan">A Mercury Call Desk offer for Cohort II</p>
+            <p className="eyebrow text-mcd-cyan">A Mercury CRM offer for Cohort II</p>
             <h1 className="mt-3 max-w-3xl text-3xl font-extrabold leading-tight sm:text-4xl lg:text-5xl">
               Build your agency <span className="text-gradient">with Mercury.</span>
             </h1>
@@ -121,7 +121,7 @@ export default function CohortPage() {
       {/* Features */}
       <section id="features" className="scroll-mt-24 bg-mcd-surface py-14 sm:py-20">
         <div className="container-x">
-          <SectionHeading eyebrow="Inside Mercury Call Desk" title="What you can put to work" />
+          <SectionHeading eyebrow="Inside Mercury CRM" title="What you can put to work" />
           <div className="mt-10 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
             {features.map((f) => <FeatureCard key={f.title} title={f.title} body={f.body} icon={f.icon} />)}
           </div>
@@ -204,7 +204,7 @@ export default function CohortPage() {
           <div aria-hidden="true" className={styles.colorRow}>
             {["#439fdb", "#ffcd00", "#c3dfc2", "#e4e4e4", "#35458c", "#ff7900", "#ffcd00"].map((color, index) => <span key={index} style={{ backgroundColor: color }} />)}
           </div>
-          <p className="mt-6 text-sm text-mcd-muted">Trial offered by Mercury Call Desk. Not affiliated with or endorsed by MasterClass Executive or Chicago Booth.</p>
+          <p className="mt-6 text-sm text-mcd-muted">Trial offered by Mercury CRM. Not affiliated with or endorsed by MasterClass Executive or Chicago Booth.</p>
         </div>
       </section>
     </>

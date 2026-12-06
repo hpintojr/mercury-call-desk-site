@@ -13,9 +13,9 @@ import { benefitWords, pillars, featureRows, homeIntegrations, insights, oneBill
 import { tiers, enterprise } from "@/content/pricing";
 
 export const metadata: Metadata = {
-  title: "Mercury Call Desk - Never miss a call again!",
+  title: "Mercury CRM - Never miss a call again!",
   description:
-    "Mercury CRM: your customer database, full dialer and phone system, and Mercury Call Desk AI assistants that answer, call, book, and follow up, 24/7.",
+    "Mercury CRM: your customer database, full dialer and phone system, and Mercury AI assistants that answer, call, book, and follow up, 24/7.",
   alternates: { canonical: "https://mercurycalldesk.com/" },
 };
 
@@ -35,7 +35,7 @@ export default function HomePage() {
               Your entire phone operation. One platform.
             </h1>
             <p className="mt-5 max-w-xl text-base text-white/75 sm:text-lg">
-              Mercury CRM combines your customer database, a full dialer and phone system, and Mercury Call Desk AI assistants that answer, call, book, and follow up, 24/7.
+              Mercury CRM combines your customer database, a full dialer and phone system, and Mercury AI assistants that answer, call, book, and follow up, 24/7.
             </p>
             <div className="mt-8 flex flex-col gap-3 sm:flex-row">
               <Button href={links.demo} size="lg">Schedule a Custom Demo</Button>

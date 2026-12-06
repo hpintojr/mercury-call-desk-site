@@ -56,7 +56,7 @@ export default function LandingPage({ page }: { page: LandingConfig }) {
               <Cta {...page.primary} variant="primary" slug={page.slug} />
               <Cta {...page.secondary} variant="ghost" slug={page.slug} />
             </div>
-            <p className="mt-4 text-xs text-white/50">The demo line is answered by the Mercury Call Desk AI assistant and says so on every call. Calls may be recorded.</p>
+            <p className="mt-4 text-xs text-white/50">The demo line is answered by the Mercury AI assistant and says so on every call. Calls may be recorded.</p>
           </div>
 
           {/* Sample call transcript */}

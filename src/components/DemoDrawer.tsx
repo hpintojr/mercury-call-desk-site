@@ -112,7 +112,7 @@ export default function DemoDrawerProvider({ children }: { children: React.React
           </div>
           <h2 className="text-lg font-extrabold text-mcd-navy">See {site.name} in Action</h2>
           <p className="max-w-[340px] text-sm text-mcd-muted">
-            See how {site.name} can answer your business calls 24/7, save your business hours each week, and reduce overhead costs. We&apos;ll demo the assistant live and discuss how it fits your specific needs.
+            See how {site.name} runs your contacts, pipeline, phone system, dialer and AI assistants in one place, for less than you pay today. We&apos;ll walk you through it live and talk through how it fits your business.
           </p>
         </header>
         <div className="relative min-h-[520px] flex-1 bg-mcd-surface">

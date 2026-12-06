@@ -3,7 +3,7 @@
 export const platformHero = {
   crumb: "Platform",
   title: "Mercury CRM: the whole phone operation, one platform",
-  body: "Your customer database, a full dialer and phone system, and Mercury Call Desk AI assistants, working as one. This is the tour.",
+  body: "Your customer database, a full dialer and phone system, and Mercury AI assistants, working as one. This is the tour.",
 };
 
 export const platformSections = [
@@ -17,7 +17,7 @@ export const platformSections = [
   {
     eyebrow: "AI Front Desk",
     title: "Assistants that answer like your best employee",
-    body: "Mercury Call Desk AI assistants pick up in under a second, hold natural conversations, book appointments, qualify leads, and follow up by SMS. 40+ languages with automatic detection, 24/7, including nights, weekends, and holidays.",
+    body: "Mercury AI assistants pick up in under a second, hold natural conversations, book appointments, qualify leads, and follow up by SMS. 40+ languages with automatic detection, 24/7, including nights, weekends, and holidays.",
     icon: "phone",
     points: ["Answers in under 1 second, every call, every time", "Books, qualifies, and follows up automatically", "100+ natural voices, 40+ languages"],
   },

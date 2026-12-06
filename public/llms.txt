@@ -1,10 +1,10 @@
-# Mercury Call Desk
+# Mercury CRM
 
-Mercury Call Desk (mercurycalldesk.com) sells AI phone agents and a full CRM
-for local service businesses and agencies. AI voice assistants answer every
+Mercury CRM (mercurycalldesk.com) is an all-in-one CRM for local service
+businesses and agencies, with built-in AI voice assistants that answer every
 call 24/7, book appointments, and follow up by SMS. Includes a full outbound
-dialer (10 lines per account), dispatch with technician tracking, and
-Mercury CRM. No setup fees.
+dialer (10 lines per account), a phone system, and dispatch with technician
+tracking. No setup fees.
 
 ## Pricing
 

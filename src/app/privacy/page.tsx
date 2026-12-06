@@ -107,7 +107,7 @@ export default function PrivacyPage() {
             "if required by law or in response to a valid request by a public authority;",
             "in connection with a merger, acquisition, or sale of assets;",
             "with your consent; or",
-            "to protect the rights, property, or safety of Mercury Call Desk, our customers, or others.",
+            "to protect the rights, property, or safety of Mercury CRM, our customers, or others.",
           ]} />
           <P>We do not sell your personal information.</P>
 

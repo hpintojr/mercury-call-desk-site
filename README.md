@@ -1,6 +1,6 @@
-# Mercury Call Desk — Website
+# Mercury CRM — Website
 
-Mobile-first marketing site for [Mercury Call Desk](https://mercurycalldesk.com). Next.js 15 · Tailwind v4 · Vercel.
+Mobile-first marketing site for [Mercury CRM](https://mercurycalldesk.com). Next.js 15 · Tailwind v4 · Vercel.
 
 ```bash
 npm install
