@@ -50,7 +50,7 @@ const productLd = {
   "@context": "https://schema.org",
   "@type": "Product",
   name: "Mercury CRM",
-  brand: { "@type": "Brand", name: "Mercury Call Desk" },
+  brand: { "@type": "Brand", name: "Mercury CRM" },
   description:
     "AI phone agents, full dialer and phone system, and Mercury CRM for local service businesses and agencies. No setup fees.",
   offers: [

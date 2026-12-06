@@ -237,7 +237,7 @@ export default function AgenciesPage() {
             {sources.map((s, i) => (
               <span key={s.href}>{i > 0 && " · "}<a href={s.href} target="_blank" rel="noopener noreferrer" className="underline">{s.label}</a></span>
             ))}
-            . GoHighLevel and HighLevel are trademarks of HighLevel, Inc. Mercury Call Desk is not affiliated with or endorsed by HighLevel.
+            . GoHighLevel and HighLevel are trademarks of HighLevel, Inc. Mercury CRM is not affiliated with or endorsed by HighLevel.
           </p>
           <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
             <p>© {new Date().getFullYear()} {site.legalName}. {site.address.join(", ")}.</p>

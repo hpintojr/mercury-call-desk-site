@@ -3,13 +3,13 @@
  * TODO items are placeholders — fill before launch.
  */
 export const site = {
-  name: "Mercury Call Desk",
-  shortName: "MCD",
+  name: "Mercury CRM",
+  shortName: "Mercury",
   tagline: "Never miss a call again!",
   description:
-    "Mercury CRM: your customer database, full dialer and phone system, and Mercury Call Desk AI assistants that answer, call, book, and follow up, 24/7.",
+    "Mercury CRM: your customer database, full dialer and phone system, and Mercury AI assistants that answer, call, book, and follow up, 24/7.",
   url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://mercurycalldesk.com",
-  legalName: "Benny & Penny | A Tech Company d/b/a Mercury Call Desk",
+  legalName: "Benny & Penny | A Tech Company d/b/a Mercury CRM",
   legalUpdated: "September 4, 2026",
   phone: "(949) 775-0451",
   phoneHref: "tel:+19497750451",

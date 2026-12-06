@@ -76,7 +76,7 @@ function CompareTable({ comparison }: { comparison: Comparison }) {
             </th>
             <th scope="col" className="bg-[#0B1C3A] px-2 py-3 text-center sm:px-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/mcd-logo-dark.svg" alt="Mercury Call Desk" className="mx-auto -my-4 h-12 w-auto max-w-full object-contain sm:h-20 sm:max-w-[240px]" />
+              <img src="/brand/mcd-logo-dark.svg" alt="Mercury CRM" className="mx-auto -my-4 h-12 w-auto max-w-full object-contain sm:h-20 sm:max-w-[240px]" />
             </th>
           </tr>
         </thead>
@@ -137,7 +137,7 @@ function PricingStrip({ comparison }: { comparison: Comparison }) {
             </p>
           </div>
           <div className="flex flex-col rounded-xl2 border-2 border-mcd-navy bg-white p-6 shadow-md sm:p-8">
-            <p className="eyebrow">Mercury Call Desk</p>
+            <p className="eyebrow">Mercury CRM</p>
             <ul className="mt-4 space-y-3 text-sm text-mcd-ink">
               {tiers.map((t) => (
                 <li key={t.id} className="flex gap-3">
@@ -205,7 +205,7 @@ export default function ComparePage({ comparison }: { comparison: Comparison }) 
           <SectionHeading
             eyebrow="Side by side"
             title="Feature comparison"
-            body={`How Mercury Call Desk stacks up against ${comparison.competitor}.`}
+            body={`How Mercury CRM stacks up against ${comparison.competitor}.`}
           />
           <div className="mt-10">
             <CompareTable comparison={comparison} />

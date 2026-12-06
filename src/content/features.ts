@@ -24,7 +24,7 @@ export const platform = [
   { title: "Industry Expertise", body: "Pre-built solutions for healthcare, real estate, home services, legal, and professional industries." },
   { title: "Global Communication", body: "Multi-language support with 100+ voice options and cultural communication adaptation." },
   { title: "Advanced Security", body: "Enterprise-grade encryption, HIPAA compliance, and secure data handling for sensitive business communications." },
-  { title: "Scalable Growth", body: "Mercury Call Desk can handle an unlimited call handling capacity with multiple AI assistants that grow with your business needs." },
+  { title: "Scalable Growth", body: "Mercury CRM can handle an unlimited call handling capacity with multiple AI assistants that grow with your business needs." },
   { title: "Outbound Calling", body: "Proactive AI-powered outreach for appointment reminders, follow-ups, lead nurturing, and customer retention campaigns." },
   { title: "Lead Intelligence", body: "Advanced lead tracking and attribution that reveals exactly how customers find you and what drives conversions." },
   { title: "Website Chat Integration", body: "Not just any chatbot. Intelligent chatbot with instant voice calling: visitors can chat or speak with your AI assistant from your website." },

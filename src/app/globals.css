@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-/* ── Mercury Call Desk brand tokens (from 04-brand-assets Logo Asset Catalog) ── */
+/* ── Mercury CRM brand tokens (from 04-brand-assets Logo Asset Catalog) ── */
 @theme {
   --color-mcd-blue: #2587ff;
   --color-mcd-sky: #12c3f1;

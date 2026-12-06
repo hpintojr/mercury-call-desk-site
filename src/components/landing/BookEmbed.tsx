@@ -34,7 +34,7 @@ export default function BookEmbed({ slug, src = links.demo }: { slug: string; sr
   return (
     <div ref={ref} className="relative min-h-[640px] overflow-hidden rounded-xl2 border border-mcd-line bg-white shadow-sm">
       {load ? (
-        <iframe src={src} title="Book a time with Mercury Call Desk" className="absolute inset-0 h-full w-full" allow="payment" loading="lazy" />
+        <iframe src={src} title="Book a time with Mercury CRM" className="absolute inset-0 h-full w-full" allow="payment" loading="lazy" />
       ) : (
         <div className="flex h-[640px] items-center justify-center text-sm text-mcd-muted">Loading calendar…</div>
       )}
