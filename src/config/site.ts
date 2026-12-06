@@ -13,7 +13,7 @@ export const site = {
   legalUpdated: "September 4, 2026",
   phone: "(949) 775-0451",
   phoneHref: "tel:+19497750451",
-  email: "hello@mercurycalldesk.com",
+  email: "hello@getmercurycrm.com",
   address: ["231 E Alessandro Blvd A-208", "Riverside, CA 92508, USA"],
   hours: "Monday - Friday: 8AM - 5PM PT",
   social: {
