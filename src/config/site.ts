@@ -33,9 +33,9 @@ export const aiLine = {
 };
 
 export const links = {
-  demo: "/demo", // On-site booking page (embeds the Sulus calendar); CTAs stay on getmercurycrm.com
-  demoEmbed: "https://crm.sulus.ai/b/demo-call-calendar", // Sulus CRM "Demo Call Calendar" public booking page - embed src only, never linked directly
-  partnerCall: "https://crm.sulus.ai/b/agency-partner-call", // Sulus CRM "Agency Partner Call" booking page (/partner)
+  demo: "/demo", // On-site booking page (native booking widget); CTAs stay on getmercurycrm.com
+  // Booking is native now (src/components/booking, /api/booking). Old CRM-hosted pages, kept for reference only:
+  legacyBooking: { demo: "https://crm.sulus.ai/b/demo-call-calendar", partner: "https://crm.sulus.ai/b/agency-partner-call" },
   demoCall: "tel:+19497750451", // number that rings the Mercury demo assistant
   login: "https://login.getmercurycrm.com/", // customer dashboard login
   /** Affiliate program (footer). */
