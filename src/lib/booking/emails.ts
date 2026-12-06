@@ -50,7 +50,7 @@ export function buildEmail(i: EmailInput): { subject: string; html: string; text
   const when = formatWhen(i.start, i.tz);
   const short = formatShortDate(i.start, i.tz);
   const callName = i.cal.name;
-  const why = `You're receiving this email because you booked a ${esc(callName)} with Mercury CRM.`;
+  const why = "You're receiving this email because you booked a call with Mercury CRM.";
   const resched = manageUrl(i.appointmentId, "reschedule");
   const cancel = manageUrl(i.appointmentId, "cancel");
   const gcal = googleCalendarUrl({ title: callName, start: i.start, end: i.end, details: `${i.cal.summary}\n\nReschedule or cancel: ${manageUrl(i.appointmentId)}` });
