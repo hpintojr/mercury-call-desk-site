@@ -38,8 +38,8 @@ export async function POST(req: Request) {
     phone: p.phone,
     email: p.email,
     message: p.message,
-    source: "mercurycalldesk.com/contact",
-    tags: ["website-contact", "sms-consent"],
+    source: "getmercurycrm.com/contact",
+    tags: ["MC website contact", "sms-consent"],
     attribution: sanitizeAttribution(p.attribution),
   });
 
