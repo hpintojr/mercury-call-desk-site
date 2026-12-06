@@ -8,7 +8,7 @@ export const site = {
   tagline: "Never miss a call again!",
   description:
     "Mercury CRM: your customer database, full dialer and phone system, and Mercury AI assistants that answer, call, book, and follow up, 24/7.",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://mercurycalldesk.com",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://getmercurycrm.com",
   legalName: "Benny & Penny | A Tech Company d/b/a Mercury CRM",
   legalUpdated: "September 4, 2026",
   phone: "(949) 775-0451",
@@ -33,9 +33,10 @@ export const aiLine = {
 };
 
 export const links = {
-  demo: "https://crm.sulus.ai/b/demo-call-calendar", // Sulus CRM "Demo Call Calendar" public booking page
+  demo: "/demo", // On-site booking page (embeds the Sulus calendar); CTAs stay on getmercurycrm.com
+  demoEmbed: "https://crm.sulus.ai/b/demo-call-calendar", // Sulus CRM "Demo Call Calendar" public booking page - embed src only, never linked directly
   partnerCall: "https://crm.sulus.ai/b/agency-partner-call", // Sulus CRM "Agency Partner Call" booking page (/partner)
-  demoCall: "tel:+19497750451", // number that rings the MCD demo assistant
+  demoCall: "tel:+19497750451", // number that rings the Mercury demo assistant
   login: "https://login.getmercurycrm.com/", // customer dashboard login
   /** Affiliate program (footer). */
   affiliate: "/partner",

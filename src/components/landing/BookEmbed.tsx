@@ -8,7 +8,7 @@ import { track } from "@/lib/track";
  * The Sulus CRM booking calendar embedded inline (not linked) so the conversion happens on
  * this page. Loads when scrolled near, fires book_open once when it comes into view.
  */
-export default function BookEmbed({ slug, src = links.demo }: { slug: string; src?: string }) {
+export default function BookEmbed({ slug, src = links.demoEmbed }: { slug: string; src?: string }) {
   const ref = useRef<HTMLDivElement>(null);
   const [load, setLoad] = useState(false);
   const fired = useRef(false);

@@ -13,7 +13,7 @@ import { pricingFaq, whyChoose, usageRates, usageExplainers, carrierFeeMarkup } 
 export const metadata: Metadata = {
   title: "Pricing",
   description: "Mercury CRM plans from $99/mo plus transparent usage rates. CRM, phone system, dialer, and AI assistants in one platform. Annual billing includes 2 months free.",
-  alternates: { canonical: "https://mercurycalldesk.com/pricing" },
+  alternates: { canonical: "https://getmercurycrm.com/pricing" },
 };
 
 const icons: IconName[] = ["star", "bolt", "zap", "clock", "chart", "users"];

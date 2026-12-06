@@ -16,7 +16,7 @@ export default async function DialScriptLogin({ searchParams }: { searchParams: 
     <div className="ds-root login">
       <form className="card" method="post" action="/api/dial-script/login">
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src="/brand/mcd-logo-dark.svg" alt={cfg.brand} />
+        <img src="/brand/mercury-crm-logo-white.png" alt={cfg.brand} />
         <h1>Sales team sign in</h1>
         <p>Enter the team password to open the {cfg.brand} dial script.</p>
         <input type="hidden" name="next" value={next} />
