@@ -371,7 +371,7 @@ export default function DialScript() {
         <aside className="side">
           <div className="brand">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src="/brand/mcd-logo-dark.svg" alt={cfg.brand} />
+            <img src="/brand/mercury-crm-logo-white.png" alt={cfg.brand} />
             <div className="co">Sales team · outbound reference</div>
             <div className="nm">Dial Script</div>
             <div className="sub">{cfg.version} · updated {cfg.updated}</div>

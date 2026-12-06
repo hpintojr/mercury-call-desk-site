@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   title: "Mercury CRM - Never miss a call again!",
   description:
     "Mercury CRM: your customer database, full dialer and phone system, and Mercury AI assistants that answer, call, book, and follow up, 24/7.",
-  alternates: { canonical: "https://mercurycalldesk.com/" },
+  alternates: { canonical: "https://getmercurycrm.com/" },
 };
 
 

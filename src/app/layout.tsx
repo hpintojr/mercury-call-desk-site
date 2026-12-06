@@ -4,7 +4,6 @@ import "./globals.css";
 import { site } from "@/config/site";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
-import DemoDrawerProvider from "@/components/DemoDrawer";
 import SiteChrome from "@/components/SiteChrome";
 import Analytics from "@/components/Analytics";
 
@@ -44,15 +43,13 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           Skip to content
         </a>
         <Analytics />
-        <DemoDrawerProvider>
-          <SiteChrome>
-            <Header />
-          </SiteChrome>
-          <main id="content">{children}</main>
-          <SiteChrome>
-            <Footer />
-          </SiteChrome>
-        </DemoDrawerProvider>
+        <SiteChrome>
+          <Header />
+        </SiteChrome>
+        <main id="content">{children}</main>
+        <SiteChrome>
+          <Footer />
+        </SiteChrome>
         <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{
@@ -60,7 +57,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
             "@context": "https://schema.org",
             "@type": "Organization",
             name: "Mercury CRM",
-            url: "https://mercurycalldesk.com",
+            url: "https://getmercurycrm.com",
             description:
               "AI phone agents, full dialer and phone system, and Mercury CRM for local service businesses and agencies.",
             sameAs: [],

@@ -76,7 +76,7 @@ function CompareTable({ comparison }: { comparison: Comparison }) {
             </th>
             <th scope="col" className="bg-[#0B1C3A] px-2 py-3 text-center sm:px-4">
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src="/brand/mcd-logo-dark.svg" alt="Mercury CRM" className="mx-auto -my-4 h-12 w-auto max-w-full object-contain sm:h-20 sm:max-w-[240px]" />
+              <img src="/brand/mercury-crm-logo-white.png" alt="Mercury CRM" className="mx-auto -my-4 h-12 w-auto max-w-full object-contain sm:h-20 sm:max-w-[240px]" />
             </th>
           </tr>
         </thead>

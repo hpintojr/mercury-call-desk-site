@@ -13,8 +13,8 @@ export const metadata: Metadata = {
     "A Mercury CRM offer for MasterClass Executive Cohort II: 90 days of Agency access with $10 in usage credit for SMS, email, voice, and AI. Then choose $333/month or $3,333/year.",
 };
 
-const TRIAL_URL = "https://login.mercurycalldesk.com/checkout/2NgSx98BoGVLUVDgjPnh?cycle=monthly";
-const ANNUAL_URL = "https://login.mercurycalldesk.com/checkout/2NgSx98BoGVLUVDgjPnh?cycle=annual";
+const TRIAL_URL = "https://login.getmercurycrm.com/checkout/2NgSx98BoGVLUVDgjPnh?cycle=monthly";
+const ANNUAL_URL = "https://login.getmercurycrm.com/checkout/2NgSx98BoGVLUVDgjPnh?cycle=annual";
 
 const features: { title: string; body: string; icon: IconName }[] = [
   { title: "Contacts and sales pipelines", body: "Keep contact details and conversations together, track deals by stage, and assign tasks so every lead has a next step.", icon: "users" },
