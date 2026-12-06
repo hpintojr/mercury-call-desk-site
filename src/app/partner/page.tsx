@@ -7,7 +7,6 @@ import Button from "@/components/Button";
 import Icon from "@/components/Icon";
 import CTABand from "@/components/CTABand";
 import BookEmbed from "@/components/landing/BookEmbed";
-import { links } from "@/config/site";
 import { partnerMeta, partnerHero, whyPartner, partnerSteps, partnerBenefits, partnerPlans } from "@/content/partner";
 
 export const metadata: Metadata = { title: partnerMeta.title, description: partnerMeta.description };
@@ -88,7 +87,7 @@ export default function PartnerPage() {
               ))}
             </ul>
           </div>
-          <div className="lg:col-span-7"><BookEmbed slug="partner" src={links.partnerCall} /></div>
+          <div className="lg:col-span-7"><BookEmbed slug="partner" cal="partner" /></div>
         </div>
       </section>
 
