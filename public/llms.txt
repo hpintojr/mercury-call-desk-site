@@ -1,48 +1,62 @@
 # Mercury CRM
 
-Mercury CRM (mercurycalldesk.com) is an all-in-one CRM for local service
-businesses and agencies, with built-in AI voice assistants that answer every
-call 24/7, book appointments, and follow up by SMS. Includes a full outbound
-dialer (10 lines per account), a phone system, and dispatch with technician
-tracking. No setup fees.
+> Mercury CRM (getmercurycrm.com) is an all-in-one CRM for local service businesses and agencies, with built-in AI voice assistants that answer every call 24/7, book appointments, and follow up by SMS and email. It includes a full outbound dialer (10 lines per account), a phone system, white-label sub-accounts for agencies, and dispatch with technician tracking. No setup fees.
+
+Mercury CRM is operated by Benny & Penny | A Tech Company d/b/a Mercury CRM, Riverside, California, and was founded by Hamilton Pinto Jr. (https://hamiltonpinto.com). It was previously called Mercury Call Desk.
+
+- Contact: hello@getmercurycrm.com, (949) 775-0451 (this number is answered by the Mercury AI assistant, so you can call it to try the product)
+- Address: 231 E Alessandro Blvd A-208, Riverside, CA 92508, USA
+- Hours: Monday to Friday, 8 AM to 5 PM Pacific
+- Customer login: https://login.getmercurycrm.com/
 
 ## Pricing
 
 - Starter: $99/mo, 5 sub-accounts, unlimited users and contacts
-- Professional: $299/mo, unlimited white-label sub-accounts, usage rebilling
-  (mark up phone, SMS, email, AI for clients)
-- Agencies: $399/mo limited-time, dispatch, AI agentic, SaaS resale rights
-- Enterprise: custom quote, 4th column of the pricing table
-- Annual billing: 2 months free. Usage billed at published per-minute/per-segment rates.
+- Professional: $299/mo, unlimited white-label sub-accounts, usage rebilling (mark up phone, SMS, email and AI for clients)
+- Agencies: $399/mo, dispatch, agentic AI, SaaS resale rights under your own brand
+- Enterprise: custom quote for high-volume businesses and agencies
+- Annual billing: 2 months free. Usage (calls, SMS, email, AI) is billed at published per-minute and per-segment rates. Every plan includes the CRM, the AI front desk and the dialer.
+- Full details: https://getmercurycrm.com/pricing
 
 ## Key pages
 
-- https://getmercurycrm.com/ - Home
-- https://getmercurycrm.com/pricing - Plans and usage rates
-- https://getmercurycrm.com/platform - Platform overview
-- https://getmercurycrm.com/features - Features
-- https://getmercurycrm.com/agencies - For agencies (GoHighLevel comparison)
-- https://getmercurycrm.com/integrations - Integrations
-- https://getmercurycrm.com/faq - FAQ
-- https://getmercurycrm.com/contact - Contact
+- [Home](https://getmercurycrm.com/): Overview of Mercury CRM and the AI front desk
+- [Pricing](https://getmercurycrm.com/pricing): Plans, usage rates and pricing FAQ
+- [Platform](https://getmercurycrm.com/platform): How the CRM, phone system, dialer and AI fit together
+- [Features](https://getmercurycrm.com/features): Feature list, including the dialer and compliance tools
+- [Integrations](https://getmercurycrm.com/integrations): Apps Mercury CRM connects to
+- [For agencies](https://getmercurycrm.com/agencies): White-label CRM for agencies moving off GoHighLevel
+- [FAQ](https://getmercurycrm.com/faq): Setup, call forwarding, AI behavior, billing and support
+- [Book a demo](https://getmercurycrm.com/demo): Schedule a live walkthrough
+- [Contact](https://getmercurycrm.com/contact)
+- [Partner program](https://getmercurycrm.com/partner): Affiliate and referral program
 
-## Verticals
+## Industries
 
-- https://getmercurycrm.com/hvac - HVAC, plumbing, electrical, roofing
-- https://getmercurycrm.com/dental - Dental
-- https://getmercurycrm.com/law - Law firms
+- [Try the AI receptionist](https://getmercurycrm.com/try)
+- [HVAC, plumbing, electrical and roofing](https://getmercurycrm.com/hvac)
+- [Dental practices](https://getmercurycrm.com/dental)
+- [Law firms](https://getmercurycrm.com/law)
+- [CRM automation](https://getmercurycrm.com/crm-automation)
+- [Free missed-call audit](https://getmercurycrm.com/audit)
 
 ## Comparisons
 
-- https://getmercurycrm.com/vs/gohighlevel
-- https://getmercurycrm.com/vs/hubspot
-- https://getmercurycrm.com/vs/salesforce
-- https://getmercurycrm.com/vs/activecampaign
-- https://getmercurycrm.com/vs/clickfunnels
-- https://getmercurycrm.com/vs/keap
-- https://getmercurycrm.com/vs/linktree
-- https://getmercurycrm.com/vs/kartra
-- https://getmercurycrm.com/vs/vendasta
-- https://getmercurycrm.com/vs/sharpspring
-- https://getmercurycrm.com/vs/klaviyo
-- https://getmercurycrm.com/vs/zoho
+- [Mercury CRM vs GoHighLevel](https://getmercurycrm.com/vs/gohighlevel)
+- [Mercury CRM vs HubSpot](https://getmercurycrm.com/vs/hubspot)
+- [Mercury CRM vs Salesforce](https://getmercurycrm.com/vs/salesforce)
+- [Mercury CRM vs ActiveCampaign](https://getmercurycrm.com/vs/activecampaign)
+- [Mercury CRM vs ClickFunnels](https://getmercurycrm.com/vs/clickfunnels)
+- [Mercury CRM vs Keap](https://getmercurycrm.com/vs/keap)
+- [Mercury CRM vs Linktree](https://getmercurycrm.com/vs/linktree)
+- [Mercury CRM vs Kartra](https://getmercurycrm.com/vs/kartra)
+- [Mercury CRM vs Vendasta](https://getmercurycrm.com/vs/vendasta)
+- [Mercury CRM vs SharpSpring](https://getmercurycrm.com/vs/sharpspring)
+- [Mercury CRM vs Klaviyo](https://getmercurycrm.com/vs/klaviyo)
+- [Mercury CRM vs Zoho](https://getmercurycrm.com/vs/zoho)
+
+## Optional
+
+- [Terms](https://getmercurycrm.com/terms)
+- [Privacy](https://getmercurycrm.com/privacy)
+- [Affiliate agreement](https://getmercurycrm.com/affiliate-agreement)

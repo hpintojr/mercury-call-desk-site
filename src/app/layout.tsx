@@ -6,6 +6,7 @@ import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SiteChrome from "@/components/SiteChrome";
 import Analytics from "@/components/Analytics";
+import { JsonLd, siteGraph } from "@/lib/jsonld";
 
 const montserrat = Montserrat({
   subsets: ["latin"],
@@ -26,7 +27,12 @@ export const metadata: Metadata = {
     url: site.url,
   },
   twitter: { card: "summary_large_image" },
-  robots: { index: true, follow: true },
+  robots: { index: true, follow: true, googleBot: { index: true, follow: true, "max-snippet": -1, "max-image-preview": "large", "max-video-preview": -1 } },
+  // Search-engine ownership tags, set in Vercel env vars (not needed if the domain is verified by DNS).
+  verification: {
+    google: process.env.NEXT_PUBLIC_GOOGLE_SITE_VERIFICATION || undefined,
+    other: process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION ? { "msvalidate.01": process.env.NEXT_PUBLIC_BING_SITE_VERIFICATION } : undefined,
+  },
 };
 
 export const viewport: Viewport = {
@@ -50,20 +56,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <SiteChrome>
           <Footer />
         </SiteChrome>
-        <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify({
-            "@context": "https://schema.org",
-            "@type": "Organization",
-            name: "Mercury CRM",
-            url: "https://getmercurycrm.com",
-            description:
-              "AI phone agents, full dialer and phone system, and Mercury CRM for local service businesses and agencies.",
-            sameAs: [],
-          }),
-        }}
-      />
+        <JsonLd data={siteGraph} />
     </body>
     </html>
   );

@@ -6,6 +6,7 @@ import { site, links } from "@/config/site";
 export const metadata: Metadata = {
   title: "Terms & Conditions",
   description: `The terms and conditions governing your use of ${site.name}.`,
+  alternates: { canonical: "https://getmercurycrm.com/terms" },
 };
 
 function H({ children }: { children: React.ReactNode }) {

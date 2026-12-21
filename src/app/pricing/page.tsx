@@ -4,6 +4,7 @@ import SectionHeading from "@/components/SectionHeading";
 import PricingCards from "@/components/PricingCards";
 import PricingCompare from "@/components/PricingCompare";
 import FAQAccordion from "@/components/FAQAccordion";
+import { JsonLd, faqLd, breadcrumbLd, ORG_ID } from "@/lib/jsonld";
 import FeatureCard from "@/components/FeatureCard";
 import Button from "@/components/Button";
 import Icon, { type IconName } from "@/components/Icon";
@@ -51,6 +52,8 @@ const productLd = {
   "@type": "Product",
   name: "Mercury CRM",
   brand: { "@type": "Brand", name: "Mercury CRM" },
+  manufacturer: { "@id": ORG_ID },
+  url: "https://getmercurycrm.com/pricing",
   description:
     "AI phone agents, full dialer and phone system, and Mercury CRM for local service businesses and agencies. No setup fees.",
   offers: [
@@ -63,7 +66,9 @@ const productLd = {
 export default function PricingPage() {
   return (
     <>
-      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(productLd) }} />
+      <JsonLd data={productLd} />
+      <JsonLd data={faqLd(pricingFaq, `${site.url}/pricing`)} />
+      <JsonLd data={breadcrumbLd([["Pricing", "/pricing"]])} />
       <PageHero crumb="Pricing" title="One platform. One bill. Clear pricing." body="Mercury CRM plans from $99/mo plus transparent, published usage rates. Every tier includes Mercury CRM, the AI front desk, and the full dialer. Already have a CRM? Keep it and we connect to it. Annual billing includes 2 months free." />
 
       <section className="py-14 sm:py-20">

@@ -8,6 +8,7 @@ import BookEmbed from "./BookEmbed";
 import { aiLine, links, site } from "@/config/site";
 import { agenciesFaq, agenciesHero, agenciesSlug as slug, ghl, included, pairs, priceCard, sources, steps, type PairCell } from "@/content/agencies";
 import { tiers } from "@/content/pricing";
+import { JsonLd, faqLd } from "@/lib/jsonld";
 
 const btn = "tap inline-flex items-center justify-center gap-2 rounded-full font-semibold transition active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-mcd-sky focus-visible:ring-offset-2 px-7 py-4 text-base";
 const btnPrimary = `${btn} bg-gradient-to-r from-mcd-blue via-mcd-sky to-mcd-cyan text-mcd-navy shadow-lg shadow-mcd-sky/30 hover:brightness-110`;
@@ -43,6 +44,7 @@ function PairCellView({ cell, dark }: { cell: PairCell; dark?: boolean }) {
 export default function AgenciesPage() {
   return (
     <>
+      <JsonLd data={faqLd(agenciesFaq, `${site.url}/${slug}`)} />
       <header className="bg-mcd-navy text-white">
         <div className="container-x flex h-20 items-center justify-between gap-4">
           <Logo />
