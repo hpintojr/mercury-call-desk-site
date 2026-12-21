@@ -6,6 +6,7 @@ import { site, links } from "@/config/site";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description: `How ${site.name} collects, uses, and protects your information.`,
+  alternates: { canonical: "https://getmercurycrm.com/privacy" },
 };
 
 function H({ children }: { children: React.ReactNode }) {

@@ -6,6 +6,7 @@ import FeatureCard from "./FeatureCard";
 import { links, site, aiLine } from "@/config/site";
 import type { Comparison, CompareCell } from "../content/comparisons";
 import { tiers } from "../content/pricing";
+import { JsonLd, breadcrumbLd } from "@/lib/jsonld";
 
 const cardIcons: IconName[] = ["mic", "phone", "zap", "chart"];
 
@@ -166,6 +167,7 @@ function PricingStrip({ comparison }: { comparison: Comparison }) {
 export default function ComparePage({ comparison }: { comparison: Comparison }) {
   return (
     <>
+      <JsonLd data={breadcrumbLd([[`Mercury CRM vs ${comparison.competitor}`, `/vs/${comparison.slug}`]])} />
       <PageHero
         crumb={`Vs ${comparison.competitor}`}
         title={`Mercury vs ${comparison.competitor}`}

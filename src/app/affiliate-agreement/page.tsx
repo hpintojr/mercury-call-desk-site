@@ -6,6 +6,7 @@ import { site, links } from "@/config/site";
 export const metadata: Metadata = {
   title: "Affiliate Agreement",
   description: `The terms of the ${site.name} affiliate program: commissions, payouts, marketing rules, and obligations.`,
+  alternates: { canonical: "https://getmercurycrm.com/affiliate-agreement" },
 };
 
 /** Program economics. TODO: confirm with Hamilton before launch. */

@@ -9,7 +9,7 @@ import CTABand from "@/components/CTABand";
 import BookEmbed from "@/components/landing/BookEmbed";
 import { partnerMeta, partnerHero, whyPartner, partnerSteps, partnerBenefits, partnerPlans } from "@/content/partner";
 
-export const metadata: Metadata = { title: partnerMeta.title, description: partnerMeta.description };
+export const metadata: Metadata = { title: partnerMeta.title, description: partnerMeta.description, alternates: { canonical: "https://getmercurycrm.com/partner" } };
 
 export default function PartnerPage() {
   return (

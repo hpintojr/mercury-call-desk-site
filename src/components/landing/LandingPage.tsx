@@ -7,6 +7,7 @@ import CallbackForm from "./CallbackForm";
 import BookEmbed from "./BookEmbed";
 import { aiLine, links, site } from "@/config/site";
 import type { LandingConfig } from "@/content/landing";
+import { JsonLd, faqLd } from "@/lib/jsonld";
 
 const btn = "tap inline-flex items-center justify-center gap-2 rounded-full font-semibold transition active:scale-[0.98] focus:outline-none focus-visible:ring-2 focus-visible:ring-mcd-sky focus-visible:ring-offset-2 px-7 py-4 text-base";
 const btnPrimary = `${btn} bg-gradient-to-r from-mcd-blue via-mcd-sky to-mcd-cyan text-mcd-navy shadow-lg shadow-mcd-sky/30 hover:brightness-110`;
@@ -33,6 +34,7 @@ export default function LandingPage({ page }: { page: LandingConfig }) {
 
   return (
     <>
+      <JsonLd data={faqLd(page.faq, `${site.url}/${page.slug}`)} />
       {/* Minimal header: logo + AI line. */}
       <header className="bg-mcd-navy text-white">
         <div className="container-x flex h-20 items-center justify-between gap-4">
